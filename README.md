@@ -1,2 +1,1 @@
-# Mio
-personal
+MI repositorio personal
